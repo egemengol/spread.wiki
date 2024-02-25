@@ -1,4 +1,4 @@
-Inspired from [https://github.com/asaskevich/EventBus](EventBus) library.
+Inspired from [Eventbus](https://github.com/asaskevich/EventBus) library.
 
 ***
 
