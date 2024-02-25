@@ -1,0 +1,13 @@
+Inspired from [https://github.com/asaskevich/EventBus](EventBus) library.
+
+***
+
+Wishes to switch to an [LMAX](https://martinfowler.com/articles/lmax.html) backend from a channel-based backend.
+
+Reference implementations:
+- [go-distruptor](https://github.com/smarty-prototypes/go-disruptor)
+- [zenq](https://github.com/alphadose/zenq)
+
+***
+
+Consider renaming to **_BroadAlert_**.
